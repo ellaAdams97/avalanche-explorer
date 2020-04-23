@@ -212,27 +212,8 @@
             padding: 4px 12px;
         }
     }
-    /*.addr{*/
-    /*    display: flex;*/
-    /*    justify-content: end;*/
-    /*    line-height: 20px;*/
-    /*    p{*/
-    /*        width: 40px;*/
-    /*        text-align: right;*/
-    /*        margin-right: 10px;*/
-    /*        word-break: break-all;*/
-    /*        opacity: 0.7;*/
-    /*    }*/
-
-    /*    a{*/
-    /*        text-decoration: none;*/
-    /*    }*/
-    /*}*/
 
     .amount{
-        /*position: absolute;*/
-        /*top: 5px;*/
-        /*right: 5px;*/
         background-color: #E6F5FF;
         font-size: 11px;
         color: #71C5FF;
