@@ -211,7 +211,7 @@ export default class ValidatorDataTable extends Vue {
             { text: "End", value: "endTime", width: 80 },
             { text: "Duration", value: "duration", width: 85 },
             { text: "Payout Address", value: "address", width: 125 },
-            { text: "Delgators", value: "delegators", width: 100 },
+            { text: "Delegators", value: "delegators", width: 100 },
             { text: "", value: "expand", align: "end" },
         ];
     }
