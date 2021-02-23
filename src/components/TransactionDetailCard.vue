@@ -3,6 +3,7 @@
         <header class="header">
             <h2><slot></slot></h2>
         </header>
+        <!-- SUMMARY -->
         <article class="meta_row">
             <p class="label">
                 ID
@@ -92,57 +93,6 @@
             </p>
             <div>
                 <p>{{ tx | getAssetType }}</p>
-            </div>
-        </article>
-        <article v-if="!isAssetGenesis" class="meta_row">
-            <p class="label">Input UTXOs</p>
-            <div v-if="inputs.length > 0">
-                <div class="utxo_headers">
-                    <p>Tx</p>
-                    <p></p>
-                    <p>Lock Time</p>
-                    <p>Threshold</p>
-                    <p>From</p>
-                    <p>Type</p>
-                    <p class="amount">Amount</p>
-                </div>
-                <utxo-row
-                    v-for="(input, i) in inputs"
-                    :key="i"
-                    class="io_item"
-                    :utxo="input"
-                    type="input"
-                ></utxo-row>
-            </div>
-            <div v-else>
-                <p>
-                    No input UTXOs found for this transaction on the Avalanche
-                    Explorer.
-                </p>
-            </div>
-        </article>
-        <article class="meta_row">
-            <p class="label">Output UTXOs</p>
-            <div v-if="tx.outputs.length > 0">
-                <div class="utxo_headers">
-                    <p>Tx</p>
-                    <p></p>
-                    <p>Lock Time</p>
-                    <p>Threshold</p>
-                    <p>To</p>
-                    <p class="type">Type</p>
-                    <p class="amount">Amount</p>
-                </div>
-                <utxo-row
-                    v-for="(output, i) in outputs"
-                    :key="i"
-                    class="io_item"
-                    :utxo="output"
-                    type="output"
-                ></utxo-row>
-            </div>
-            <div v-else>
-                <p>No output utxos found for this transaction.</p>
             </div>
         </article>
     </section>
