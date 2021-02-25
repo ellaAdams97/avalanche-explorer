@@ -14,10 +14,10 @@
         <!-- From/To -->
         <span class="force-ellipsis">
             <router-link
-                v-for="({ address, displayText }, i) in utxo.addresses"
+                v-for="({ address, displayAddress }, i) in utxo.addresses"
                 :key="i"
                 :to="`/address/X-${address}`"
-                >{{ displayText }}</router-link
+                >{{ displayAddress }}</router-link
             >
         </span>
         <div class="type">
