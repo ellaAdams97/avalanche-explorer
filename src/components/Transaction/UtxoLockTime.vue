@@ -1,12 +1,14 @@
 <template>
     <div v-if="time !== 0">
         <div class="utxo_label">Lock Time</div>
-        <div v-if="isBeforeNow === true">
+        <div v-if="isUnlocked">
             Unlocked since
             {{ date.toLocaleString() }} ({{ (time * 1000) | fromNow }})
         </div>
         <div v-else>
-            Output can be spent {{ time | toNow }} ({{ date.toLocaleString() }})
+            Output can be spent {{ (time * 1000) | fromNow }} ({{
+                date.toLocaleString()
+            }})
         </div>
     </div>
 </template>
@@ -19,7 +21,7 @@ import { Vue, Component, Prop } from 'vue-property-decorator'
 export default class UtxoLockTime extends Vue {
     @Prop() time!: number
 
-    get isBeforeNow(): boolean {
+    get isUnlocked(): boolean {
         const now = new Date().getTime() / 1000
         return this.time < now ? true : false
     }
