@@ -1,8 +1,5 @@
 <template>
-    <section v-if="blockchain" class="card meta">
-        <header class="header">
-            <h2>{{ blockchain.name }} Details</h2>
-        </header>
+    <section class="stats">
         <article class="meta_row">
             <p class="label">Name</p>
             <p class="blockchain">
